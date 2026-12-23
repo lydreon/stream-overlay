@@ -3,7 +3,7 @@
 <p align="center"><img src="img/logo.png" width="90" alt="Stream Overlay"></p>
 <h1 align="center">Stream Overlay для мака</h1>
 <p align="center">macOS 13.5 або новіша. Один файл для всіх маків: і Apple M, і Intel.</p>
-<p align="center"><b>⏳ Версія для мака ще готується.</b><br>Кнопка завантаження з'явиться тут, щойно закінчимо перевірку.</p>
+<p align="center"><a href="https://github.com/lydreon/stream-overlay/releases/latest/download/StreamOverlay.dmg"><b>⬇️ Завантажити для мака</b></a></p>
 
 ## Як встановити
 
@@ -11,7 +11,7 @@
 
 ### 1. Завантаж програму
 
-Коли версія вийде, натисни **Завантажити для мака** вгорі сторінки. Файл називається `StreamOverlay.dmg`. Завантажуй лише з цієї сторінки.
+Натисни [**Завантажити**](https://github.com/lydreon/stream-overlay/releases/latest/download/StreamOverlay.dmg). Файл називається `StreamOverlay.dmg`. Завантажуй лише з цієї сторінки.
 
 ### 2. Перетягни в «Програми»
 
