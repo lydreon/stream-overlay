@@ -1,4 +1,4 @@
-[← На головну](README.md) · [Версія для мака](mac.md)
+[← На головну](README.md) · [Версія для macOS](mac.md)
 
 <p align="center"><img src="img/logo.png" width="90" alt="Stream Overlay"></p>
 <h1 align="center">Stream Overlay для Windows</h1>

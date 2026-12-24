@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Це повідомлення побачать усі. Не пиши паролів і не показуй на знімках нічого особистого.
-        Можливо, відповідь уже є на сторінці для [Windows](https://github.com/lydreon/stream-overlay/blob/main/windows.md#якщо-щось-не-так) або [мака](https://github.com/lydreon/stream-overlay/blob/main/mac.md#якщо-щось-не-так).
+        Можливо, відповідь уже є на сторінці для [Windows](https://github.com/lydreon/stream-overlay/blob/main/windows.md#якщо-щось-не-так) або [macOS](https://github.com/lydreon/stream-overlay/blob/main/mac.md#якщо-щось-не-так).
   - type: dropdown
     id: system
     attributes:
@@ -14,15 +14,15 @@ body:
       options:
         - Windows 11
         - Windows 10
-        - Мак з Apple M
-        - Мак з Intel
+        - Mac з Apple M
+        - Mac з Intel
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Версія програми
-      description: Видно в меню значка з трьох шарів (біля годинника, на маку вгорі екрана) або в налаштуваннях, розділ «Оновлення»
+      description: Видно в меню значка з трьох шарів (біля годинника, на macOS вгорі екрана) або в налаштуваннях, розділ «Оновлення»
       placeholder: наприклад, 1.0.10
     validations:
       required: true
