@@ -115,4 +115,4 @@ Twitch, YouTube і Kick потрібні лише для спільного ча
 
 Докладніше про теми, стікери, привітання й чат написано у файлі [Instruction.html](https://github.com/lydreon/stream-overlay/releases/latest/download/Instruction.html): завантаж його й відкрий у браузері. Він написаний для Windows, але розділи 7–13 на маку такі самі.
 
-Питання чи помилка? [Напиши тут](https://github.com/lydreon/stream-overlay/issues).
+Питання чи помилка? [Напиши тут](https://github.com/lydreon/stream-overlay/issues/new/choose). Для цього потрібен безкоштовний акаунт GitHub.

@@ -1,0 +1,11 @@
+name: Питання або ідея
+description: Щось незрозуміло або чогось бракує
+labels: [question]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Що хочеш запитати чи запропонувати?
+      description: Це повідомлення побачать усі, тож не пиши нічого особистого.
+    validations:
+      required: true
