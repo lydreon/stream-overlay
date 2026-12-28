@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Це повідомлення побачать усі. Не пиши паролів і не показуй на знімках нічого особистого.
-        Можливо, відповідь уже є на сторінці для [Windows](https://github.com/lydreon/stream-overlay/blob/main/windows.md#якщо-щось-не-так) або [macOS](https://github.com/lydreon/stream-overlay/blob/main/mac.md#якщо-щось-не-так).
+        Можливо, відповідь уже є на сторінці [Якщо щось не працює](https://github.com/lydreon/stream-overlay/blob/main/guide/help.md).
   - type: dropdown
     id: system
     attributes:

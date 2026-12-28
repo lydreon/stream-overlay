@@ -4,10 +4,13 @@
 
 <h2 align="center">Який у тебе комп'ютер?</h2>
 <p align="center">
-  <a href="windows.md"><img src="img/pick-windows.png" width="400" alt="Windows 10 або 11: як встановити"></a>
-  <a href="mac.md"><img src="img/pick-mac.png" width="400" alt="Mac, macOS 13.5 або новіша: як встановити"></a>
+  <a href="guide/start/windows.md"><img src="img/pick-windows.png" width="400" alt="Windows 10 або 11: як встановити"></a>
+  <a href="guide/start/mac.md"><img src="img/pick-mac.png" width="400" alt="Mac, macOS 13.5 або новіша: як встановити"></a>
 </p>
 <p align="center">Натисни на свій: відкриється сторінка із завантаженням і поясненням по кроках.</p>
+
+<h3 align="center"><a href="guide/README.md">📖 Інструкція</a></h3>
+<p align="center">Як додати на стрім і що робить кожне налаштування. <a href="guide/help.md">Щось не працює?</a></p>
 
 ![Оверлей на стрімі: подарунок, топи, цілі й стрічка подій](img/overlay.jpg)
 
@@ -36,6 +39,6 @@
 - **Код закритий,** тож тут лежать лише готові файли й пояснення.
 - **Не пов'язана** з TikTok, Twitch, YouTube чи Kick.
 
-[Усі правила](LICENSE.md) · [Подяки](credits.md) · [Що нового в програмі](changes.md)
+[Усі правила](LICENSE.md) · [Подяки](legal/credits.md) · [Що нового в програмі](changes.md)
 
 Питання чи помилка? [Напиши тут](https://github.com/lydreon/stream-overlay/issues/new/choose). Для цього потрібен безкоштовний акаунт GitHub.
