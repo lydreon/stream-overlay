@@ -92,4 +92,4 @@
 
 ---
 
-← [Оновлення](updates.md) · [Зміст](../README.md) · [Реакції](reactions.md) →
+← [Розташування](layout.md) · [Зміст](../README.md) · [Цілі й ефекти](effects.md) →

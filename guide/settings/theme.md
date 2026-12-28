@@ -42,4 +42,4 @@
 
 ---
 
-← [Реакції](reactions.md) · [Зміст](../README.md) · [Цілі й ефекти](effects.md) →
+← [Канали й адреси](channels.md) · [Зміст](../README.md) · [Розташування](layout.md) →
