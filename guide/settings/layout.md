@@ -42,4 +42,4 @@
 
 ---
 
-← [Тема](theme.md) · [Зміст](../README.md) · [Сторінки](pages.md) →
+← [Своя тема](own-theme.md) · [Зміст](../README.md) · [Сторінки](pages.md) →
